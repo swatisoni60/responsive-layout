@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A laptop on a desk">
+  <rect width="600" height="400" fill="#eeeeee"/>
+  <rect x="0" y="300" width="600" height="100" fill="#cfcfcf"/>
+  <rect x="170" y="130" width="260" height="160" rx="8" fill="#333"/>
+  <rect x="184" y="144" width="232" height="132" fill="#f7f7f7"/>
+  <rect x="200" y="162" width="110" height="8" fill="#888"/>
+  <rect x="200" y="182" width="170" height="6" fill="#bbb"/>
+  <rect x="200" y="198" width="150" height="6" fill="#bbb"/>
+  <rect x="200" y="214" width="180" height="6" fill="#bbb"/>
+  <path d="M140 290 H460 L480 312 H120 Z" fill="#555"/>
+  <rect x="470" y="262" width="36" height="38" rx="4" fill="#fff" stroke="#999" stroke-width="3"/>
+  <path d="M506 272 h12 a8 8 0 0 1 0 18 h-12" fill="none" stroke="#999" stroke-width="3"/>
+</svg>

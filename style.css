@@ -1,0 +1,54 @@
+/* Mobile layout is the default. The desktop layout is the media query at the bottom. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+  overflow-wrap: break-word;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a { color: #0b5cad; }
+
+h1, h2, h3 { font-family: Arial, Helvetica, sans-serif; line-height: 1.25; }
+h1 { font-size: 2rem; margin: 1rem 0 0.25rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; border-bottom: 1px solid #ccc; padding-bottom: 0.25rem; }
+h3 { font-size: 1rem; margin: 0 0 0.2rem; }
+
+p { margin: 0 0 1rem; }
+
+.page { padding: 1rem; }
+
+.role { color: #555; }
+
+.projects { list-style: none; padding: 0; margin: 0; }
+.projects li { margin-bottom: 1rem; }
+.projects p { margin: 0; }
+
+footer { margin-top: 2.5rem; font-size: 0.85rem; color: #666; }
+
+/* Desktop layout: intro on the left, content on the right */
+@media (min-width: 800px) {
+  .page {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 3rem;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+  }
+
+  .intro { position: sticky; top: 3rem; align-self: start; }
+  h2:first-child { margin-top: 0; }
+  main section:first-child h2 { margin-top: 0; }
+}
